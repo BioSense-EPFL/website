@@ -67,12 +67,12 @@ committee:
   - name: "Ece Ekin"
     role: "Chief Communications Officer"
     program: "BSc. Life Sciences"
-    photo: "placeholder.png"
+    photo: "ece.jpg"
 
   - name: "Asya Cavdar"
     role: "Chief Communications Officer"
     program: "BSc. Life Sciences"
-    photo: "placeholder.png"
+    photo: "asya.jpg"
 
 competition_team:
   - name: "Alixe Kirbihler"
