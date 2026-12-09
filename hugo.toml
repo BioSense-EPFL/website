@@ -52,12 +52,6 @@ title = "BioSense EPFL"
   weight = 4
 
 [[menus.main]]
-  name = "Hackathon"
-  url = "/projects/hackathon/"
-  parent = "projects"
-  weight = 5
-
-[[menus.main]]
   name = "Our Team"
   url = "/our-team/"
   weight = 3
