@@ -13,9 +13,9 @@ During this week in Eindhoven, our biosensor is tested, and we pitch to differen
 
 <a href="https://sensus.org" target="_blank" rel="noopener" class="btn btn-primary">Read more about SensUs →</a>
 
-## Ongoing Project — 2026
+## Ongoing Project — 2027
 
-The current iteration of the SensUs project focuses on **continuous levodopa monitoring for Parkinson's disease**, with the goal of improving treatment precision and patients' quality of life. Our 2026 competition team is exploring different approaches to develop a practical and reliable solution.
+The current iteration of the SensUs project focuses on **continuous levodopa monitoring for Parkinson's disease**, with the goal of improving treatment precision and patients' quality of life. Our 2027 competition team is exploring different approaches to develop a practical and reliable solution.
 
 In parallel, they are working closely with clinicians and speaking with patients to better understand their challenges and how such a sensor could support their daily lives.
 
@@ -32,6 +32,11 @@ In parallel, they are working closely with clinicians and speaking with patients
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>2027</td>
+      <td>Parkinson's</td>
+      <td>Levodopa</td>
+    </tr>
     <tr>
       <td>2026</td>
       <td>Parkinson's</td>
